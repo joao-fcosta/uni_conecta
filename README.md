@@ -1,18 +1,46 @@
-# uni_conecta
+# UniConecta
 
-PROJETO DESAFIO X
+Aplicativo em Flutter que conecta os estudantes da UniCatólica — mapa do campus, mentoria, bolsas, horários, regulamentos e apoio acadêmico em um só lugar.
 
-## Getting Started
+Projeto desenvolvido para o **Desafio X** da UniCatólica-TO.
 
-This project is a starting point for a Flutter application.
+## Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- **Home** — acesso rápido às principais seções do app
+- **Mapa do campus** — locais e pontos de interesse da universidade
+- **Mentoria** — conexão com mentores
+- **Bolsas** — informações sobre bolsas de estudo
+- **Horários** — grade de horários e aulas
+- **Regulamentos** — normas e documentos da instituição
+- **Apoio acadêmico** — suporte aos estudantes
+- **Perfil** — dados do usuário
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tecnologias
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** e **Dart** (SDK ^3.7.2)
+- **lucide_icons** para os ícones
+- Material Design
 
-teste
+## Como rodar
+
+Pré-requisitos: Flutter SDK instalado.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Estrutura
+
+```
+lib/
+├── main.dart          # Rotas do app
+├── colors.dart
+├── screens/           # Home, mapa, mentoria, bolsas, horários, regulamentos, perfil e apoio acadêmico
+├── ui/                # Cores e componentes de interface
+└── widgets/           # Cards, menu, navegação e itens reutilizáveis
+```
+
+## Licença
+
+MIT
